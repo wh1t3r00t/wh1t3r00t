@@ -1,8 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
-  <title>Signal waveform</title>
-  <rect width="36" height="36" rx="9" fill="#211b41"/>
-  <g transform="translate(2 2)" shape-rendering="crispEdges">
-  <path fill="#3eacbd" d="M2 14h3v5H2zm5 -5h3v15H7zm5 -5h3v24h-3zm5 8h3v9h-3zm5 -4h3v17h-3zm5 6h3v5h-3Z"/>
-  <path fill="#88ead9" d="M2 14h3v3H2zm5 -5h3v8H7zm5 -5h3v13h-3zm5 8h3v5h-3zm5 -4h3v9h-3zm5 6h3v3h-3Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+  <title>Mobile signal levels</title>
+  <defs><linearGradient id="bar" x2=".3" y2="1"><stop offset="0.00" stop-color="#92f6ff"/><stop offset="0.50" stop-color="#42beca"/><stop offset="1.00" stop-color="#3452c7"/></linearGradient><linearGradient id="side" x2=".3" y2="1"><stop offset="0.00" stop-color="#279ebd"/><stop offset="1.00" stop-color="#3735a1"/></linearGradient></defs>
+  <style>@media (prefers-reduced-motion: no-preference) {.band{animation: levels 2.5s ease-in-out infinite;transform-origin:0 108px}@keyframes levels{0%,100%{transform:scaleY(.78)}45%{transform:scaleY(1)}75%{transform:scaleY(.64)}}}</style>
+  <ellipse cx="64" cy="115" rx="47" ry="8" fill="#4f2b87" opacity=".17"/>
+  <g transform="translate(6 0)"><g class="band" style="animation-delay:-0s">
+    <path d="M0 75l16 6v33l-16 -6Z" fill="url(#bar)"/>
+    <path d="M16 81l11 -8v33l-11 8Z" fill="url(#side)"/>
+    <path d="M0 75l11 -7 16 5 -11 8Z" fill="#b6fffb"/>
+    <path d="M15 83V112" stroke="#8fe9ff" stroke-width="1.7"/>
+   </g></g>
+<g transform="translate(36 0)"><g class="band" style="animation-delay:-0.38s">
+    <path d="M0 54l16 6v54l-16 -6Z" fill="url(#bar)"/>
+    <path d="M16 60l11 -8v54l-11 8Z" fill="url(#side)"/>
+    <path d="M0 54l11 -7 16 5 -11 8Z" fill="#b6fffb"/>
+    <path d="M15 62V112" stroke="#8fe9ff" stroke-width="1.7"/>
+   </g></g>
+<g transform="translate(66 0)"><g class="band" style="animation-delay:-0.76s">
+    <path d="M0 34l16 6v74l-16 -6Z" fill="url(#bar)"/>
+    <path d="M16 40l11 -8v74l-11 8Z" fill="url(#side)"/>
+    <path d="M0 34l11 -7 16 5 -11 8Z" fill="#b6fffb"/>
+    <path d="M15 42V112" stroke="#8fe9ff" stroke-width="1.7"/>
+   </g></g>
+<g transform="translate(96 0)"><g class="band" style="animation-delay:-1.1400000000000001s">
+    <path d="M0 12l16 6v96l-16 -6Z" fill="url(#bar)"/>
+    <path d="M16 18l11 -8v96l-11 8Z" fill="url(#side)"/>
+    <path d="M0 12l11 -7 16 5 -11 8Z" fill="#b6fffb"/>
+    <path d="M15 20V112" stroke="#8fe9ff" stroke-width="1.7"/>
+   </g></g>
 </svg>

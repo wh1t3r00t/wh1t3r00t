@@ -1,13 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
-  <title>Investigation folder</title>
-  <rect width="36" height="36" rx="9" fill="#211b41"/>
-  <g transform="translate(2 2)" shape-rendering="crispEdges">
-  <path fill="#ac80fe" d="M3 8h1V6h10v1h2v2h11v1h1v4H3Z"/>
-  <path fill="#7253ca" d="M3 11h25v14H3Z"/>
-  <path fill="#d4b1ff" d="M2 12h27v2h-1v9h-1v2H4v-2H3v-7H2Z"/>
-  <path fill="#a072e8" d="M4 16h23v7H4z"/>
-  <path fill="#2a2146" d="M15 13h2v-2h7v2h2v2h1v6h-2v2h2v2h2v2h2v3h-4v-2h-2v-2h-2v-2h-6v-1h-2v-2h-2v-6h2Z"/>
-  <path fill="#ffce8d" d="M17 15v-2h6v2h2v5h-2v2h-6v-2h-2v-5Z"/>
-  <path fill="#704379" d="M17 16h1v-1h4v1h1v3h-1v1h-4v-1h-1Z"/><path fill="#ffedd1" d="M17 15h3v2h-3Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+  <title>Investigation folder and magnifier</title>
+  <defs><linearGradient id="front" x2=".3" y2="1"><stop offset="0.00" stop-color="#f2d9ff"/><stop offset="0.33" stop-color="#b386ff"/><stop offset="0.67" stop-color="#693aed"/><stop offset="1.00" stop-color="#342283"/></linearGradient><linearGradient id="back" x2=".3" y2="1"><stop offset="0.00" stop-color="#eaabff"/><stop offset="0.50" stop-color="#8651ed"/><stop offset="1.00" stop-color="#4a2d9f"/></linearGradient><linearGradient id="paper" x2=".3" y2="1"><stop offset="0.00" stop-color="#fffbee"/><stop offset="1.00" stop-color="#ffdba3"/></linearGradient><linearGradient id="gold" x2=".3" y2="1"><stop offset="0.00" stop-color="#fff5cb"/><stop offset="0.50" stop-color="#ffa759"/><stop offset="1.00" stop-color="#b44148"/></linearGradient><linearGradient id="lens" x2=".3" y2="1"><stop offset="0.00" stop-color="#aaffff"/><stop offset="0.33" stop-color="#489bf7"/><stop offset="0.67" stop-color="#5733c0"/><stop offset="1.00" stop-color="#151554"/></linearGradient></defs>
+  <style>@media (prefers-reduced-motion: no-preference) {.glass {animation: examine 5.8s ease-in-out infinite} @keyframes examine {0%,100% {transform:translate(0,0)} 46% {transform:translate(-9px,-4px)} 68% {transform:translate(-5px,1px)}}}</style>
+  <ellipse cx="64" cy="115" rx="47" ry="8" fill="#4f2b87" opacity=".17"/>
+  <path d="M10 18 41 13 53 23 107 17Q116 16 116 25V91L102 103 23 112Q13 113 12 103L5 28Z" fill="#482080"/>
+   <path d="M11 19 42 14 53 24 105 18Q112 17 111 26L107 89 17 106 7 27Q6 21 11 19Z" fill="url(#back)" stroke="#e9bbff" stroke-width="2"/>
+   <path d="M18 44 22 32 98 24 105 43Z" fill="#bf99ee"/>
+   <path d="M18 56 23 38 100 30 104 60Z" fill="url(#paper)" stroke="white" stroke-width="2"/>
+   <path d="M16 46 99 37Q107 36 105 45L99 101Q98 108 90 109L24 115Q14 116 14 106L8 56Q7 48 16 46Z" fill="#452897"/>
+   <path d="M16 45 97 37Q105 36 103 44L96 98Q95 105 88 106L21 112Q15 112 15 104L9 54Q8 46 16 45Z" fill="url(#front)" stroke="#c999ff" stroke-width="2.3"/>
+   <path d="M14 47 96 39" stroke="#fff6ff" stroke-width="3" stroke-linecap="round"/>
+   <path d="M24 62 53 59m-28 14 20 -2" stroke="#efe2ff" stroke-width="5" stroke-linecap="round"/>
+   <g class="glass">
+     <path d="M98 87 116 108" stroke="#35174a" stroke-width="19" stroke-linecap="round"/>
+     <path d="M98 85 116 105" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+     <circle cx="84" cy="73" r="29" fill="#31114c"/>
+     <circle cx="84" cy="69" r="29" fill="url(#gold)" stroke="#fff1b9" stroke-width="2"/>
+     <circle cx="84" cy="69" r="21.5" fill="url(#lens)" stroke="#78387e" stroke-width="3"/>
+     <path d="M70 70Q70 58 82 55" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+   </g>
 </svg>

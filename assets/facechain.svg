@@ -1,13 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
-  <title>Camera</title>
-  <rect width="36" height="36" rx="9" fill="#211b41"/>
-  <g transform="translate(2 2)" shape-rendering="crispEdges">
-  <path fill="#8562d2" d="M2 10h8V6h12v4h8v16H2Z"/>
-  <path fill="#ceadff" d="M2 10h7V8h2V6h10v2h2v2h7v5H2Z"/>
-  <path fill="#6f52bb" d="M2 23h28v3H2Z"/>
-  <path fill="#312757" d="M9 14h2v-2h2v-2h6v2h2v2h2v7h-2v2h-2v2h-6v-2h-2v-2H9Z"/>
-  <path fill="#5ac4d9" d="M11 15h2v-2h6v2h2v5h-2v2h-6v-2h-2Z"/>
-  <path fill="#4857a8" d="M14 15h4v1h1v4h-5Z"/>
-  <path fill="#fcf2cf" d="M12 14h4v3h-4zm13 -2h3v2h-3Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+  <title>Camera with a glass lens</title>
+  <defs><linearGradient id="case" x2=".3" y2="1"><stop offset="0.00" stop-color="#f1ecff"/><stop offset="0.33" stop-color="#b797ff"/><stop offset="0.67" stop-color="#8261df"/><stop offset="1.00" stop-color="#5231ac"/></linearGradient><linearGradient id="body" x2=".3" y2="1"><stop offset="0.00" stop-color="#544695"/><stop offset="0.50" stop-color="#382374"/><stop offset="1.00" stop-color="#1c193b"/></linearGradient><linearGradient id="rim" x2=".3" y2="1"><stop offset="0.00" stop-color="#c5ffff"/><stop offset="0.33" stop-color="#5fceff"/><stop offset="0.67" stop-color="#4077f6"/><stop offset="1.00" stop-color="#7b60d7"/></linearGradient><radialGradient id="lens" cx=".72" cy=".75"><stop stop-color="#a5fff3"/><stop offset=".3" stop-color="#477bee"/><stop offset=".8" stop-color="#281564"/><stop offset="1" stop-color="#090f3a"/></radialGradient></defs>
+  <style>@media (prefers-reduced-motion: no-preference) {.glint {animation: glimmer 5s ease-in-out infinite} @keyframes glimmer {0%,64%,100% {opacity:.36} 78% {opacity:1}}}</style>
+  <ellipse cx="64" cy="115" rx="47" ry="8" fill="#4f2b87" opacity=".17"/>
+  <path fill="#382766" d="M5 43 17 28 32 26 38 15 79 12 92 24 113 25 123 37V92Q122 102 110 103L24 115 6 104Z"/>
+   <path fill="url(#case)" d="M7 39 14 31 35 27 41 17 78 14 88 26 114 24 121 33 111 45 110 58 7 70Z"/>
+   <path fill="#342261" d="M39 29 76 26 82 38 33 43Z"/>
+   <path fill="#ffd391" d="M44 31 71 28 74 35 40 39Z"/>
+   <path fill="url(#body)" d="M5 56 110 46 110 99Q110 105 103 105L16 115Q5 116 5 104Z"/>
+   <path fill="url(#case)" d="M6 95 110 85 110 101Q110 108 101 109L17 117Q5 118 5 109Z"/>
+   <path fill="#493483" d="M110 38 121 33V93L109 106Z"/>
+   <path d="M18 67V89" stroke="#9981f9" stroke-width="6" stroke-linecap="round"/>
+   <circle cx="97" cy="36" r="6" fill="#fff1be"/>
+   <circle cx="66" cy="74" r="38" fill="#211449"/>
+   <circle cx="60" cy="77" r="37" fill="url(#rim)" stroke="#d7ddff" stroke-width="2"/>
+   <circle cx="60" cy="77" r="29" fill="url(#lens)" stroke="#312353" stroke-width="4"/>
+   <circle cx="60" cy="77" r="17" fill="#1a1750" stroke="#6daffc" stroke-width="2.5"/>
+   <g class="glint" fill="#e6ffff"><ellipse cx="48" cy="65" rx="10" ry="8"/><circle cx="72" cy="86" r="5"/></g>
 </svg>
