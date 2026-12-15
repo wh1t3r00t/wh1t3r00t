@@ -64,7 +64,7 @@
     <g transform="translate(64 56)">
       <path d="M0 11V0h11m10 0h11v11m0 10v11H21m-10 0H0V21" fill="none" stroke="#6ff7ce" stroke-width="3"/>
       <circle cx="16" cy="16" r="5" fill="#6ff7ce"/>
-      <text x="51" y="24" fill="#78efcd" font-size="23" font-family="'Courier New',monospace" font-weight="bold" letter-spacing="4">M818872</text>
+      <text x="51" y="24" fill="#78efcd" font-size="23" font-family="'Courier New',monospace" font-weight="bold" letter-spacing="4">wh1t3r00t</text>
     </g>
     <text x="59" y="182" fill="#f4f9ff" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="92" letter-spacing="-4">Meet Rathod<tspan fill="#6ff7ce">.</tspan></text>
     <text x="64" y="240" font-size="28" fill="#c2d9ed" font-family="Arial,Helvetica,sans-serif">OSINT<tspan fill="#6ff7ce">&#160;&#160;/&#160;&#160;</tspan>Digital forensics<tspan fill="#6ff7ce">&#160;&#160;/&#160;&#160;</tspan>Full-stack development</text>
