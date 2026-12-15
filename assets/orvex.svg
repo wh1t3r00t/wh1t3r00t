@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
+  <title>Parcel</title>
+  <rect width="36" height="36" rx="9" fill="#211b41"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <path fill="#ffca80" d="M3 9h3V7h4V5h4V3h4v2h4v2h4v2h3v14h-3v2h-4v2h-4v2h-4v-2h-4v-2H6v-2H3Z"/>
+  <path fill="#f39067" d="M3 11h4v2h4v2h4v13h-1v-1h-4v-2H6v-2H3Z"/>
+  <path fill="#bc5877" d="M29 11h-4v2h-4v2h-4v13h1v-1h4v-2h4v-2h3Z"/>
+  <path fill="#fff0bf" d="M10 5h4v2h4v2h4v2h3v7h-4v-5h-3v-2h-4V9h-4V7H8V6h2Z"/>
+  <path fill="#713753" d="M6 19h3v2H6Z"/>
+  </g>
+</svg>

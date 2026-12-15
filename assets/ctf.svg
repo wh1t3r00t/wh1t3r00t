@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
+  <title>Capture the flag</title>
+  <rect width="36" height="36" rx="9" fill="#211b41"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <path fill="#a18ce6" d="M5 3h3v24H5zM2 26h11v3H2Z"/>
+  <path fill="#f08a65" d="M8 5h13v4h9v12H17v-4H8Z"/>
+  <path fill="#feab78" d="M8 5h13v12H8z"/>
+  <path fill="#aa4763" d="M17 17h4v2h-2v2h-2Z"/>
+  <path fill="#ffd7a3" d="M8 5h13v2H8zm13 4h9v2h-9Z"/>
+  <path fill="#fff4d9" d="M13 9h3v4h-3Z"/>
+  </g>
+</svg>

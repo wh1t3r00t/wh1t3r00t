@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img">
+  <title>Signal waveform</title>
+  <rect width="36" height="36" rx="9" fill="#211b41"/>
+  <g transform="translate(2 2)" shape-rendering="crispEdges">
+  <path fill="#3eacbd" d="M2 14h3v5H2zm5 -5h3v15H7zm5 -5h3v24h-3zm5 8h3v9h-3zm5 -4h3v17h-3zm5 6h3v5h-3Z"/>
+  <path fill="#88ead9" d="M2 14h3v3H2zm5 -5h3v8H7zm5 -5h3v13h-3zm5 8h3v5h-3zm5 -4h3v9h-3zm5 6h3v3h-3Z"/>
+  </g>
+</svg>
